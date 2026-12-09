@@ -1,2 +1,80 @@
 # AI-Powered-Endangered-Species-Population-Predictor
 AI-powered system for predicting endangered species populations and providing conservation recommendations.
+
+# Features
+
+• Predict future population of endangered species using machine learning.
+
+• Analyze historical population and environmental data.
+
+• Classify extinction risk (Safe, Vulnerable, Endangered, Critically Endangered, Near Extinction).
+
+• Interactive dashboard with charts and analytics.
+
+• Analyze historical population and environmental data.
+
+• Classify extinction risk (Safe, Vulnerable, Endangered, Critically Endangered, Near Extinction).
+
+• Interactive dashboard with charts and analytics.
+
+• Al-based conservation recommendations.
+
+• Species and dataset management through an admin panel.
+
+• Upload and process CSV datasets.
+
+• Generate downloadable prediction reports.
+
+• Secure user authentication and role-based access.
+
+• Responsive web interface for desktop and mobile devices.
+
+# Tech Stack
+
+• Frontend: HTML, CSS, Bootstrap 5,JavaScript
+
+• Backend: Python, Flask
+
+• Machine Learning: Pandas, NumPy, Scikit-learn (Random Forest, XGBoost, Linear Regression), TensorFlow/Keras (optional)
+
+• Database: Supabase
+
+• Visualization: Chart.js
+
+• Version Control: Git & GitHub
+
+# Project Workflow
+
+Upload historical and environmental datasets.
+
+Preprocess and clean the data.
+
+Train the machine learning model.
+
+Predict future species population.
+
+Classify extinction risk.
+
+Generate Al-powered conservation recommendations.
+
+Visualize results through an interactive dashboard and reports.
+
+# Objective
+
+The goal of this project is to support wildlife conservation by providing accurate population predictions and actionable insights, enabling informed decisions for protecting endangered
+
+# Future Enhancements
+
+• Real-time weather and satellite data integration.
+
+• Explainable AI (SHAP/LIME) for model interpretation.
+
+• GIS-based habitat visualization.
+
+• Deep learning models such as LSTM for long-term forecasting.
+
+• Deployment on cloud platforms with live monitoring.
+
+# License
+
+This project is developed for academic and educational purposes as a final-year engineering project.
