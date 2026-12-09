@@ -4,17 +4,29 @@ An Al-driven web application that predicts future population trends of endangere
 # Features
 
 • Predict future population of endangered species using machine learning.
+
 • Analyze historical population and environmental data.
+
 • Classify extinction risk (Safe, Vulnerable, Endangered, Critically Endangered, Near Extinction).
+
 • Interactive dashboard with charts and analytics.
+
 • Analyze historical population and environmental data.
+
 • Classify extinction risk (Safe, Vulnerable, Endangered, Critically Endangered, Near Extinction).
+
 • Interactive dashboard with charts and analytics.
+
 • Al-based conservation recommendations.
+
 • Species and dataset management through an admin panel.
+
 • Upload and process CSV datasets.
+
 • Generate downloadable prediction reports.
+
 • Secure user authentication and role-based access.
+
 • Responsive web interface for desktop and mobile devices.
 
 
