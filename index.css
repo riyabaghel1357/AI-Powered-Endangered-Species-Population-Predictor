@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #10B981;
+  --color-brand-green-hover: #059669;
+  --color-brand-blue: #3B82F6;
+  --color-brand-blue-hover: #2563EB;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-poppins);
+    background-color: #020905;
+    color: #ECFDF5;
+  }
+}
